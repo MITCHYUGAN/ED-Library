@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { createRoot } from 'react-dom/client';
 import {
   ArrowUpRight, ArrowRight, BookOpen, Check, ChevronDown, CircleHelp,
   ClipboardCheck, GraduationCap, LibraryBig, Menu, Play, Sparkles, X,
@@ -109,3 +110,5 @@ function App() {
 }
 
 export default App;
+
+createRoot(document.getElementById('root')).render(<App />);
