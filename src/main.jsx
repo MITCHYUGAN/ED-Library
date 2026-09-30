@@ -77,7 +77,7 @@ function App() {
             <h1><span>Launch your</span><em>Digital Learning</em><span>Space</span></h1>
             <p className="hero-lede">ED Library helps organisations manage all their online learning resources.</p>
             <div className="hero-actions"><a className="button button--coral" href="#demo">Book a demo <ArrowUpRight size={17} /></a><a className="text-link text-link--light" href="#platform">Explore the platform <ArrowRight size={16} /></a></div>
-            <div className="hero-proof"><span><Check size={14} /> No software to install</span><span><Check size={14} /> Built for organisations</span></div>
+            <div className="hero-proof"><span><Check size={14} /> Courses, books &amp; records</span><span><Check size={14} /> Built for organisations</span></div>
           </div>
           <div className="hero-visual" aria-label="ED Library workspace preview">
             <div className="hero-orbit hero-orbit--one" /><div className="hero-orbit hero-orbit--two" />
